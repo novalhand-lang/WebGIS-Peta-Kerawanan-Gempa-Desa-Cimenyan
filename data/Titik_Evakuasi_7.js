@@ -1,0 +1,1 @@
+var json_Titik_Evakuasi_7 = {"type":"FeatureCollection","name":"Titik_Evakuasi_7","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Id":0.0},"geometry":{"type":"Point","coordinates":[107.656584894000048,-6.902171889999977]}}]}
